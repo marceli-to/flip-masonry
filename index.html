@@ -9,26 +9,23 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   
   <!-- Phosphor Icons -->
   <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css">
 </head>
 <body>
-  <!-- Background mesh -->
-  <div class="bg-gradient-mesh"></div>
-
   <!-- Navigation -->
-  <nav class="sticky top-0 z-50 nav-glass">
-    <div id="nav-inner" class="max-w-6xl mx-auto flex items-center justify-between h-16 px-6">
-      <a href="#" class="font-semibold text-lg text-white/90 hover:text-white transition-colors">
+  <nav class="nav">
+    <div class="max-w-5xl mx-auto flex items-center justify-between h-14 px-6">
+      <a href="#" class="font-semibold text-lg no-underline text-[var(--color-text-1)]">
         Flip Masonry
       </a>
       <div class="flex items-center gap-1">
-        <a href="#demo" class="px-3 py-2 text-sm text-white/60 hover:text-white hover:bg-white/5 rounded-lg transition-all">Demo</a>
-        <a href="#features" class="px-3 py-2 text-sm text-white/60 hover:text-white hover:bg-white/5 rounded-lg transition-all">Features</a>
-        <a href="#usage" class="px-3 py-2 text-sm text-white/60 hover:text-white hover:bg-white/5 rounded-lg transition-all">Usage</a>
-        <a href="https://github.com/marceli-to/flip-masonry" target="_blank" rel="noopener" class="ml-2 px-3 py-2 text-sm text-white/60 hover:text-white hover:bg-white/5 rounded-lg transition-all flex items-center gap-2">
+        <a href="#demo" class="nav-link">Demo</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#usage" class="nav-link">Usage</a>
+        <a href="https://github.com/marceli-to/flip-masonry" target="_blank" rel="noopener" class="nav-link flex items-center gap-1.5">
           <i class="ph ph-github-logo"></i>
           GitHub
         </a>
@@ -36,33 +33,30 @@
     </div>
   </nav>
 
-  <main class="relative z-10">
+  <main>
     <!-- Hero -->
-    <section class="min-h-[85vh] flex items-center px-6 py-24">
-      <div class="max-w-6xl mx-auto w-full">
+    <section class="py-24 px-6">
+      <div class="max-w-5xl mx-auto">
         <div class="max-w-2xl">
-          <span class="badge badge-accent mb-6 animate-on-scroll">
+          <span class="badge badge-accent mb-5 inline-flex">
             <i class="ph ph-lightning"></i>
             v1.0 — No dependencies
           </span>
           
-          <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6 leading-[1.1] animate-on-scroll">
-            Smooth masonry with 
-            <span class="bg-gradient-to-r from-violet-400 via-blue-400 to-cyan-400 bg-clip-text text-transparent">
-              FLIP animations
-            </span>
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-5 leading-[1.1]">
+            Smooth masonry with FLIP animations
           </h1>
           
-          <p class="text-lg md:text-xl text-white/50 mb-8 max-w-xl leading-relaxed animate-on-scroll">
+          <p class="text-lg text-[var(--color-text-2)] mb-8 max-w-xl leading-relaxed">
             A lightweight masonry grid using CSS Grid and FLIP — the animation technique that captures positions before and after layout changes, then animates the difference using GPU-accelerated transforms.
           </p>
           
-          <div class="flex flex-wrap gap-4 animate-on-scroll">
+          <div class="flex flex-wrap gap-3">
             <a href="#demo" class="btn btn-primary btn-lg">
               <i class="ph ph-play"></i>
               View Demo
             </a>
-            <a href="#usage" class="btn btn-secondary btn-lg">
+            <a href="#usage" class="btn btn-lg">
               <i class="ph ph-code"></i>
               Quick Start
             </a>
@@ -72,14 +66,14 @@
     </section>
 
     <!-- Demo -->
-    <section id="demo" class="px-6 py-24">
-      <div class="max-w-6xl mx-auto">
-        <header class="mb-12">
-          <h2 class="text-3xl font-bold mb-3">Live Demo</h2>
-          <p class="text-white/50">Try it out — resize your browser or use the controls below</p>
+    <section id="demo" class="py-16 px-6">
+      <div class="max-w-5xl mx-auto">
+        <header class="mb-8">
+          <h2 class="text-2xl font-semibold mb-2">Live Demo</h2>
+          <p class="text-[var(--color-text-2)]">Try it out — resize your browser or use the controls below</p>
         </header>
         
-        <div class="flex flex-wrap gap-3 mb-8">
+        <div class="flex flex-wrap gap-2 mb-6">
           <button class="demo-btn" data-cols="5">5 Columns</button>
           <button class="demo-btn active" data-cols="4">4 Columns</button>
           <button class="demo-btn" data-cols="3">3 Columns</button>
@@ -96,70 +90,70 @@
     </section>
 
     <!-- Features -->
-    <section id="features" class="px-6 py-24">
-      <div class="max-w-6xl mx-auto">
-        <header class="mb-12">
-          <h2 class="text-3xl font-bold mb-3">Why Flip Masonry?</h2>
-          <p class="text-white/50">Built for performance and simplicity</p>
+    <section id="features" class="py-16 px-6">
+      <div class="max-w-5xl mx-auto">
+        <header class="mb-8">
+          <h2 class="text-2xl font-semibold mb-2">Why Flip Masonry?</h2>
+          <p class="text-[var(--color-text-2)]">Built for performance and simplicity</p>
         </header>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           <article class="card animate-on-scroll">
-            <div class="w-12 h-12 flex items-center justify-center text-xl text-violet-400 bg-violet-400/10 rounded-xl mb-4">
+            <div class="feature-icon mb-4">
               <i class="ph ph-lightning"></i>
             </div>
-            <h3 class="text-lg font-semibold text-white mb-2">60fps Animations</h3>
-            <p class="text-sm text-white/50 leading-relaxed">
+            <h3 class="text-lg font-semibold mb-2">60fps Animations</h3>
+            <p class="text-sm text-[var(--color-text-2)] leading-relaxed m-0">
               Uses transform-only FLIP animations — GPU-accelerated, no layout thrashing.
             </p>
           </article>
 
           <article class="card animate-on-scroll">
-            <div class="w-12 h-12 flex items-center justify-center text-xl text-violet-400 bg-violet-400/10 rounded-xl mb-4">
+            <div class="feature-icon mb-4">
               <i class="ph ph-feather"></i>
             </div>
-            <h3 class="text-lg font-semibold text-white mb-2">Tiny Footprint</h3>
-            <p class="text-sm text-white/50 leading-relaxed">
+            <h3 class="text-lg font-semibold mb-2">Tiny Footprint</h3>
+            <p class="text-sm text-[var(--color-text-2)] leading-relaxed m-0">
               Under 3KB minified. No dependencies. Just drop it in and go.
             </p>
           </article>
 
           <article class="card animate-on-scroll">
-            <div class="w-12 h-12 flex items-center justify-center text-xl text-violet-400 bg-violet-400/10 rounded-xl mb-4">
+            <div class="feature-icon mb-4">
               <i class="ph ph-grid-four"></i>
             </div>
-            <h3 class="text-lg font-semibold text-white mb-2">Native CSS Grid</h3>
-            <p class="text-sm text-white/50 leading-relaxed">
+            <h3 class="text-lg font-semibold mb-2">Native CSS Grid</h3>
+            <p class="text-sm text-[var(--color-text-2)] leading-relaxed m-0">
               Leverages CSS Grid for layout instead of JavaScript calculations.
             </p>
           </article>
 
           <article class="card animate-on-scroll">
-            <div class="w-12 h-12 flex items-center justify-center text-xl text-violet-400 bg-violet-400/10 rounded-xl mb-4">
+            <div class="feature-icon mb-4">
               <i class="ph ph-device-mobile"></i>
             </div>
-            <h3 class="text-lg font-semibold text-white mb-2">Responsive</h3>
-            <p class="text-sm text-white/50 leading-relaxed">
+            <h3 class="text-lg font-semibold mb-2">Responsive</h3>
+            <p class="text-sm text-[var(--color-text-2)] leading-relaxed m-0">
               Adapts to any screen size. Control columns via CSS media queries.
             </p>
           </article>
 
           <article class="card animate-on-scroll">
-            <div class="w-12 h-12 flex items-center justify-center text-xl text-violet-400 bg-violet-400/10 rounded-xl mb-4">
+            <div class="feature-icon mb-4">
               <i class="ph ph-image"></i>
             </div>
-            <h3 class="text-lg font-semibold text-white mb-2">Image-Aware</h3>
-            <p class="text-sm text-white/50 leading-relaxed">
+            <h3 class="text-lg font-semibold mb-2">Image-Aware</h3>
+            <p class="text-sm text-[var(--color-text-2)] leading-relaxed m-0">
               Automatically handles image loading and recalculates layouts.
             </p>
           </article>
 
           <article class="card animate-on-scroll">
-            <div class="w-12 h-12 flex items-center justify-center text-xl text-violet-400 bg-violet-400/10 rounded-xl mb-4">
+            <div class="feature-icon mb-4">
               <i class="ph ph-plugs-connected"></i>
             </div>
-            <h3 class="text-lg font-semibold text-white mb-2">Simple API</h3>
-            <p class="text-sm text-white/50 leading-relaxed">
+            <h3 class="text-lg font-semibold mb-2">Simple API</h3>
+            <p class="text-sm text-[var(--color-text-2)] leading-relaxed m-0">
               Add, remove, and shuffle items with smooth animated transitions.
             </p>
           </article>
@@ -168,19 +162,19 @@
     </section>
 
     <!-- Usage -->
-    <section id="usage" class="px-6 py-24">
-      <div class="max-w-6xl mx-auto">
-        <header class="mb-12">
-          <h2 class="text-3xl font-bold mb-3">Quick Start</h2>
-          <p class="text-white/50">Get up and running in minutes</p>
+    <section id="usage" class="py-16 px-6">
+      <div class="max-w-5xl mx-auto">
+        <header class="mb-8">
+          <h2 class="text-2xl font-semibold mb-2">Quick Start</h2>
+          <p class="text-[var(--color-text-2)]">Get up and running in minutes</p>
         </header>
 
-        <div class="install-box mb-8">
+        <div class="install-box mb-6">
           <code>npm install flip-masonry</code>
           <button class="copy-btn" onclick="copyCode(this, 'npm install flip-masonry')">Copy</button>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
           <div class="code-block">
             <div class="code-header">
               <span>HTML</span>
@@ -225,18 +219,18 @@ masonry.<span class="token-function">layout</span>();</pre>
     </section>
 
     <!-- CTA -->
-    <section class="px-6 py-24">
-      <div class="max-w-2xl mx-auto text-center">
-        <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to get started?</h2>
-        <p class="text-white/50 mb-8 text-lg">
+    <section class="py-16 px-6">
+      <div class="max-w-xl mx-auto text-center">
+        <h2 class="text-2xl md:text-3xl font-semibold mb-3">Ready to get started?</h2>
+        <p class="text-[var(--color-text-2)] mb-6">
           The perfect temporary solution until native CSS masonry lands in all major browsers.
         </p>
-        <div class="flex flex-wrap justify-center gap-4">
+        <div class="flex flex-wrap justify-center gap-3">
           <a href="https://github.com/marceli-to/flip-masonry" target="_blank" rel="noopener" class="btn btn-primary btn-lg">
             <i class="ph ph-github-logo"></i>
             View on GitHub
           </a>
-          <a href="https://www.npmjs.com/package/flip-masonry" target="_blank" rel="noopener" class="btn btn-secondary btn-lg">
+          <a href="https://www.npmjs.com/package/flip-masonry" target="_blank" rel="noopener" class="btn btn-lg">
             <i class="ph ph-package"></i>
             npm Package
           </a>
@@ -246,10 +240,10 @@ masonry.<span class="token-function">layout</span>();</pre>
   </main>
 
   <!-- Footer -->
-  <footer class="relative z-10 px-6 py-12 border-t border-white/5">
-    <div class="max-w-6xl mx-auto text-center">
-      <p class="text-sm text-white/40">
-        made with ❤️ by <a href="https://marceli.to" target="_blank" rel="noopener" class="text-white/60 hover:text-white transition-colors">marceli.to</a> and Jarvis
+  <footer class="py-8 px-6 border-t border-[var(--color-border)]">
+    <div class="max-w-5xl mx-auto text-center">
+      <p class="text-sm text-[var(--color-text-3)] m-0">
+        made with ❤️ by <a href="https://marceli.to" target="_blank" rel="noopener">marceli.to</a> and Jarvis
       </p>
     </div>
   </footer>

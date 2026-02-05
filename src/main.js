@@ -258,27 +258,7 @@ window.copyCode = function(btn, text) {
   })
 }
 
-// Navigation scroll effect
-function initNav() {
-  const navInner = document.getElementById('nav-inner')
-  if (!navInner) return
-
-  let scrolled = false
-
-  function onScroll() {
-    const shouldBeScrolled = window.scrollY > 100
-    if (shouldBeScrolled !== scrolled) {
-      scrolled = shouldBeScrolled
-      navInner.classList.toggle('nav-scrolled', scrolled)
-    }
-  }
-
-  window.addEventListener('scroll', onScroll, { passive: true })
-  onScroll()
-}
-
 // Initialize on DOM ready
 document.addEventListener('DOMContentLoaded', () => {
-  initNav()
   initDemo()
 })
