@@ -1,0 +1,42 @@
+/**
+ * FlipMasonry - Base CSS
+ * Include this or use as reference for your own styles
+ */
+
+[data-masonry-grid] {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 16px;
+  grid-auto-rows: 1px;
+}
+
+[data-masonry-cell] {
+  overflow: hidden;
+  display: block;
+  transition: transform 0.2s ease-out, opacity 0.2s ease-out;
+}
+
+[data-masonry-cell] img {
+  width: 100%;
+  display: block;
+  height: auto;
+}
+
+/* Responsive columns */
+@media (max-width: 1024px) {
+  [data-masonry-grid] {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  [data-masonry-grid] {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  [data-masonry-grid] {
+    grid-template-columns: 1fr;
+  }
+}

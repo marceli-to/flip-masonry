@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+*.log
+npm-debug.log*
+
+# Generated images (for demo only)
+img/
+
+# Keep dist in git for direct GitHub installs
+# Uncomment if you prefer to build on install:
+# dist/

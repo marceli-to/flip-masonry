@@ -1,0 +1,42 @@
+{
+  "name": "flip-masonry",
+  "version": "1.0.0",
+  "description": "A lightweight, animated masonry grid using CSS Grid and FLIP animations",
+  "type": "module",
+  "main": "./dist/flip-masonry.js",
+  "module": "./dist/flip-masonry.js",
+  "types": "./dist/flip-masonry.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/flip-masonry.d.ts",
+      "import": "./dist/flip-masonry.js"
+    },
+    "./css": "./dist/flip-masonry.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "mkdir -p dist && cp src/flip-masonry.js dist/ && cp src/flip-masonry.d.ts dist/ && cp src/flip-masonry.css dist/"
+  },
+  "keywords": [
+    "masonry",
+    "grid",
+    "css-grid",
+    "layout",
+    "animation",
+    "flip",
+    "gallery",
+    "responsive"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "homepage": "",
+  "bugs": {
+    "url": ""
+  }
+}
